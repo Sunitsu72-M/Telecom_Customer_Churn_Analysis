@@ -1,0 +1,4 @@
+- Project title: Telecom Customer Churn Analysis
+- Project objective: Analyze customer data to understand churn patterns and identify factors associated with customer attrition.
+- Dataset source: IBM Telco Customer Churn Dataset.
+- Technologies: Python, Pandas, NumPy, Matplotlib, Seaborn, SQL and Power BI.
